@@ -36,8 +36,7 @@ Then install **Pika** from the plugin list. Installing signs you in to Pika and 
 ```
 plugins/pika/.codex-plugin/plugin.json  native Codex plugin manifest
 plugins/pika/.claude-plugin/        Claude Code manifest
-plugins/pika/.mcp.json              Codex MCP configuration
-plugins/pika/mcp.json               Claude MCP configuration
+plugins/pika/.mcp.json              Claude and Codex MCP configuration
 plugins/pika/skills/                task skills
 .claude-plugin/marketplace.json     Claude Code marketplace
 .agents/plugins/marketplace.json    Codex and ChatGPT marketplace
