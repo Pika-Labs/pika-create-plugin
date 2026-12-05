@@ -9,7 +9,7 @@ description: Use when Pika asks for sign-in or reconnect, a previously working P
    A generic `Internal error` is not proof of expired authorization. Check with the read-only `get_account` once, unless it already failed in this attempt. If it succeeds, the connection works: troubleshoot the original tool instead. If it also fails, say: "I couldn't check your Pika connection. Try reconnecting Pika, then I'll check it again." Do not diagnose expiration from a 403, quota refusal, provider error, or a single generic error.
 2. **Use the host's sign-in action.** Point to its Connect or Reconnect prompt when shown. Otherwise:
    - Codex desktop or ChatGPT: open Pika's plugin settings, choose the affected connected account, then **Reconnect**. Keep the existing installation and account; do not uninstall or connect a different account as a workaround.
-   - Claude Desktop: open Pika under connector settings and reconnect/sign in there.
+   - claude.ai or Claude Desktop: with the Pika plugin, open **Customize > Plugins > Pika**, and reconnect the existing account under **Connectors**. If you installed Pika as a standalone connector, reconnect it from connector settings.
    - Claude Code: open `/mcp`, choose Pika, and authenticate.
    - Codex CLI with a directly configured MCP server: use `codex mcp login <server-name>`. Use the name from `codex mcp list`; do not assume the official store connection is a CLI MCP server.
    The user completes sign-in and any consent. Do not ask for tokens, passwords or OAuth URLs in chat. Do not change approval preferences.

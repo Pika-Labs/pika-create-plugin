@@ -8,11 +8,27 @@ The plugin connects your agent to Pika's MCP server (`https://mcp.pika.art/mcp`)
 
 ### Claude (claude.ai and Claude Desktop)
 
-1. Open **Customize > Plugins**, choose **Add**, then **Add marketplace**.
-2. Enter `Pika-Labs/pika-create-plugin` and install **Pika**.
-3. On the plugin's **Connectors** tab, connect Pika and sign in.
+1. [Open Pika in Claude](https://claude.ai/customize/plugins/new?marketplace=Pika-Labs%2Fpika-create-plugin&plugin=pika). If Claude opens **Add marketplace**, click **Sync**.
+2. Select **Pika** from **pika-create-plugin** and click **Add**.
+3. Under **Connectors**, click **Connect** and sign in to Pika.
+
+<details>
+<summary>Manual setup</summary>
+
+In Claude, open **Plugins → Add → Add marketplace**, choose **Add from a repository**, and enter `Pika-Labs/pika-create-plugin`. Click **Sync**, then follow steps 2 and 3.
+
+</details>
+
+<details>
+<summary>Trouble connecting?</summary>
+
+If Claude detects **No sign-in**, choose **Sign in now → Register automatically**. Click **Add**, then approve access in Pika.
+
+</details>
 
 Choose **Check for updates** in the plugin to get new versions.
+
+Plugins need a paid Claude plan. On the Free plan, add a custom connector instead (**Customize > Connectors > Add custom connector**, URL `https://mcp.pika.art/mcp`); that adds Pika's tools but not its skills. Use one path, not both: the plugin already carries its own connector.
 
 ### Claude Code
 
@@ -21,7 +37,7 @@ Choose **Check for updates** in the plugin to get new versions.
 /plugin install pika@pika
 ```
 
-Then run `/mcp` and sign in to Pika.
+Then run `/reload-plugins` (or restart Claude Code) and `/mcp` to sign in to Pika.
 
 ### Codex
 
@@ -30,6 +46,20 @@ codex plugin marketplace add Pika-Labs/pika-create-plugin
 ```
 
 Then install **Pika** from the plugin list. Installing signs you in to Pika and runs the `onboarding` skill.
+
+### Other agents: MCP server and skills
+
+1. Add `https://mcp.pika.art/mcp` to your agent as a remote (HTTP) MCP server and sign in to Pika when it asks. Most skills call Pika's tools, so do this first.
+2. Install the skills with either CLI:
+
+   ```sh
+   npx skills add Pika-Labs/pika-create-plugin
+   gh skill install Pika-Labs/pika-create-plugin --all --agent <agent>
+   ```
+
+   Neither command adds the MCP server.
+
+Setting Pika up with an AI agent? Point it at [INSTALL_FOR_AGENTS.md](INSTALL_FOR_AGENTS.md).
 
 ## Contents
 

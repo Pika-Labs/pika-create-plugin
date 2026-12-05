@@ -12,7 +12,9 @@ Setup is a short conversation, not a form: a few lines per message, one question
 1. **Sign in.** If there are no Pika tools in your tool list, Pika isn't connected or signed in. Tell the user how to sign in, then stop:
    - Codex CLI: run `codex mcp login pika` (`codex mcp list` shows the server's name and whether it's logged in).
    - Codex or ChatGPT app: sign in to Pika from the plugin's settings, then start a new chat.
-   - Claude Code: run `/mcp` and sign in to Pika.
+   - Claude Code: run `/mcp` and sign in to Pika. If Pika isn't listed there, run `/reload-plugins` (or restart Claude Code) first.
+   - claude.ai or Claude Desktop with the Pika plugin: open **Customize > Plugins > Pika**. Under **Connectors**, choose **Connect** for the bundled connector. If Claude detects **No sign-in**, select **Sign in now** and **Register automatically**, click **Add**, then approve access in Pika. If the connector is already configured, reconnect it there.
+   - A client with no Pika connection configured (for example claude.ai on the Free plan, which can't install plugins, or another MCP client): add `https://mcp.pika.art/mcp` as a remote MCP server (a custom connector in Claude) and sign in when the client asks.
 2. **Account.** Call `get_account` with `{}`.
    - If it fails with a sign-in error or a generic `Internal error`, follow `pika-reconnect`. An existing connection may need refreshing; a generic error alone does not prove the user is signed out. Do not repeat the failed account check before reconnecting.
    - If the user installed Pika in the middle of a task, go to **Jump in**.
