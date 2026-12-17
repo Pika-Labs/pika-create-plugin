@@ -11,7 +11,8 @@ Each video model has its own idea of a good prompt. Find the model below, read i
 
 | Model (`create_video`) | Guide |
 | --- | --- |
-| `seedance-25` | `references/bytedance-seedance-2.5.md` |
+| `seedance-26`, `seedance-26-flash` | `references/bytedance-seedance-2.5.md` |
+| `seedance-25`, `seedance-25-flash` | `references/bytedance-seedance-2.5.md` |
 | `seedance`, `seedance-mini` | `references/bytedance-seedance-2.0.md` |
 | `minimax-h3` | `references/minimax-h3.md` |
 | `kling` | `references/kling-v3.md` |
@@ -32,7 +33,7 @@ Apps that render on Seedance 2.5 (`product_ad`, `podcast_creator` and `swap-anyt
 - Duration, aspect ratio, resolution and audio on/off are fields, and their descriptions give each model's limits. Keep them out of the prompt.
 - A guide may mention a control the tool doesn't expose, such as a negative prompt or a seed. Restate a negative as the wanted result inside the prompt, or leave it out.
 - `minimax-h3`: send a first frame (`image_url`, optional `end_image_url`) or a reference set (`image_urls`, `video_urls`, `audio_urls`), not both. Reference audio needs an image or clip alongside it.
-- Multi-shot (`seedance-25`, up to 30 s): one line per shot, timecoded and consecutive, each with its own framing, action and end point, ending in "Hard cut.": `Shot 1 (0–6 s): … Hard cut.` One camera move per shot. Describe each character, product and place identically in every shot.
+- Multi-shot (`seedance-25` or `seedance-26`, up to 30 s): one line per shot, timecoded and consecutive, each with its own framing, action and end point, ending in "Hard cut.": `Shot 1 (0–6 s): … Hard cut.` One camera move per shot. Describe each character, product and place identically in every shot.
 
 ## Defaults when a guide is silent
 

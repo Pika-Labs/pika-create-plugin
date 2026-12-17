@@ -1,6 +1,6 @@
-# ByteDance Seedance 2.5 — Prompt Guide
+# ByteDance Seedance 2.5 & 2.6 — Prompt Guide
 
-Seedance 2.5 generates video from text alone or from image, video, and audio references, and it can also edit and extend existing videos. Start by stating what you want to generate, then add reference materials, event progression, visual treatment, and audio as needed. Its defining skill is **reference control** — telling the model exactly what each material contributes, and which materials belong to which scene.
+Seedance 2.5 and 2.6 generate video from text alone or from image, video, and audio references, and can also edit and extend existing videos. Start by stating what you want to generate, then add reference materials, event progression, visual treatment, and audio as needed. Their defining skill is **reference control** — telling the model exactly what each material contributes, and which materials belong to which scene.
 
 ## Core prompt formula
 Combine these flexibly; omit any you don't need:
