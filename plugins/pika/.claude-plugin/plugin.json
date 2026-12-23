@@ -1,7 +1,7 @@
 {
   "name": "pika",
   "displayName": "Pika",
-  "version": "0.21.8",
+  "version": "0.21.9",
   "description": "Make and edit images, video, music, sound effects and voice with Pika's creation apps.",
   "author": {
     "name": "Pika",
@@ -9,6 +9,7 @@
   },
   "homepage": "https://pika.art",
   "repository": "https://github.com/Pika-Labs/pika-create-plugin",
+  "license": "MIT",
   "keywords": [
     "video",
     "image",
